@@ -1,21 +1,22 @@
-# Dashboard UI
+# Auraboost Admin Platform
 
-A comprehensive dashboard UI built with React and Vite, featuring multiple sections for managing business operations including graphs, buyer requests, transactions, and settings.
+A cutting-edge admin dashboard for managing League of Legends boosting services. Auraboost is a fast and secure platform designed to streamline the boosting process for players looking to improve their ranks in the game.
 
 ## Features
 
-- **Dashboard Home**: View analytics graphs and recent buyer requests
-- **Buyer Details**: See detailed information about buyers and manage their data
-- **Selling Details**: Track sales information and accept/reject selling requests
-- **Transaction History**: Monitor all transactions with detailed breakdowns
-- **Support System**: Dedicated support section for user assistance
-- **General Settings**: Manage account and application settings
-- **Boilerplate Templates**: Pre-built dashboard components and layouts
+- **Dashboard Analytics**: Real-time statistics and performance metrics for boosting operations
+- **Order Management**: Track and manage boosting orders with detailed status updates
+- **Player Profiles**: Comprehensive player data and rank history tracking
+- **Boosting Queue**: Efficient queue management system for active boosting sessions
+- **Payment Processing**: Secure transaction handling and payment tracking
+- **Customer Support**: Integrated support system for client communication
+- **Admin Controls**: Advanced administrative tools for platform management
+- **Security Monitoring**: Built-in security features to protect accounts and operations
 
 ## Project Structure
 
 ```
-dashboard_UI/
+auraboost-admin/
 ├── public/
 │   └── logo/
 ├── src/
@@ -31,8 +32,7 @@ dashboard_UI/
 ├── index.html
 ├── package.json
 ├── postcss.config.js
-├── tailwind.config.js
-└── vite.config.js
+└── tailwind.config.js
 ```
 
 ## Setup Instructions
@@ -45,12 +45,12 @@ dashboard_UI/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/faysaldev/Dashboard_UI.git
+git clone https://github.com/your-repo/auraboost-admin.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd Dashboard_UI
+cd auraboost-admin
 ```
 
 3. Install dependencies:
@@ -78,6 +78,10 @@ The application will be accessible at `http://localhost:5173`
 - Tailwind CSS
 - ESLint
 - PostCSS
+
+## About Auraboost
+
+Auraboost is a premium League of Legends boosting platform that offers fast and secure ranking solutions. Our platform connects skilled players with those looking to climb the ranked ladder efficiently and safely. With advanced security measures and experienced boosters, Auraboost ensures a reliable and trustworthy boosting experience.
 
 ## Contributing
 
